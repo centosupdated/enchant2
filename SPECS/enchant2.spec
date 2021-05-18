@@ -1,6 +1,6 @@
 Name:          enchant2
 Version:       2.2.3
-Release:       2%{?snap}%{?dist}
+Release:       3%{?snap}%{?dist}
 Summary:       An Enchanting Spell Checking Library
 
 License:       LGPLv2+
@@ -92,6 +92,10 @@ find %{buildroot} -name '*.la' -delete
 
 
 %changelog
+* Tue Oct 13 2020 Tomas Popela <tpopela@redhat.com> - 2.2.3-3
+- Rebuild for the annobin fixes
+- Resolves: rhbz#1703990
+
 * Wed Feb 07 2018 Fedora Release Engineering <releng@fedoraproject.org> - 2.2.3-2
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_28_Mass_Rebuild
 
